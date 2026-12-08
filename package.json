@@ -1,0 +1,13 @@
+{
+  "name": "web-performance-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "encode": "node encode.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "ssim.js": "5.0.1"
+  }
+}
