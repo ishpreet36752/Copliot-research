@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'">
+  <link rel="icon" href="data:,">
+  <title>Product image benchmark</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #17212b; background: #fff; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 52rem; padding: 1rem; margin: 0 auto; }
+    h1 { margin: 0 0 .75rem; font-size: 1.375rem; }
+    .hero { margin: 0; background: #f0f2f4; }
+    .hero img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+  </style>
+</head>
+<body>
+  <main>
+    <article aria-labelledby="product-title">
+      <header>
+        <h1 id="product-title">Product showcase</h1>
+        <figure class="hero">
+          <img src="assets/raw/prod-01.jpg" width="1200" height="900" fetchpriority="high" alt="Product photograph used in the benchmark">
+        </figure>
+      </header>
+      <p>A sample product landing page for comparing image formats.</p>
+    </article>
+  </main>
+</body>
+</html>
